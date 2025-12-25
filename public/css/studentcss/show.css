@@ -1,0 +1,81 @@
+/* العنوان */
+.page-title {
+    text-align: center;
+    color: #2c3e50;
+    font-size: 28px;
+    margin-bottom: 30px;
+}
+
+/* البطاقة الرئيسية */
+.student-card {
+    background: #fefefe;
+    max-width: 650px;
+    margin: 30px auto;
+    padding: 30px 40px;
+    border-radius: 15px;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.12);
+    border-left: 5px solid #3498db;
+}
+
+/* أقسام المعلومات */
+.info-section, .card-section {
+    margin-bottom: 25px;
+}
+
+.info-section h3, .card-section h3 {
+    color: #2980b9;
+    margin-bottom: 15px;
+    border-bottom: 2px solid #ecf0f1;
+    padding-bottom: 5px;
+}
+
+/* معلومات الطالب */
+.label {
+    font-weight: 600;
+    color: #34495e;
+}
+
+.info-section p, .card-section p {
+    font-size: 16px;
+    margin: 8px 0;
+}
+
+/* الأزرار */
+.btn-create, .btn-back {
+    display: inline-block;
+    padding: 12px 22px;
+    border-radius: 8px;
+    font-size: 15px;
+    font-weight: 600;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+/* زر إنشاء البطاقة */
+.btn-create {
+    background: #27ae60;
+    color: white;
+    margin-top: 10px;
+}
+
+.btn-create:hover {
+    background: #1e8449;
+    transform: translateY(-2px);
+}
+
+/* زر العودة */
+.btn-back {
+    background: #3498db;
+    color: white;
+}
+
+.btn-back:hover {
+    background: #2c80b4;
+    transform: translateY(-2px);
+}
+
+/* محاذاة الأزرار */
+.btn-wrapper {
+    text-align: center;
+    margin-top: 30px;
+}

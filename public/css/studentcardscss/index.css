@@ -1,0 +1,91 @@
+.page-title {
+    text-align: center;
+    color: #333;
+    margin-bottom: 25px;
+}
+
+/* زر إنشاء بطاقة جديدة */
+.btn-primary {
+    padding: 10px 16px;
+    background: #007bff;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    text-decoration: none;
+    display: inline-block;
+    margin-bottom: 20px;
+}
+
+.btn-primary:hover {
+    background: #0056b3;
+}
+
+/* الجدول */
+.table {
+    width: 90%;
+    margin: 0 auto;
+    border-collapse: collapse;
+    background: white;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+.table th {
+    background: #f0f0f0;
+    padding: 12px;
+    text-align: center;
+    font-weight: bold;
+}
+
+.table td {
+    padding: 12px;
+    text-align: center;
+    border-top: 1px solid #ddd;
+}
+
+/* أزرار الأكشن */
+.action-buttons a,
+.action-buttons button {
+    padding: 7px 12px;
+    border-radius: 5px;
+    font-size: 14px;
+    border: none;
+    cursor: pointer;
+    text-decoration: none;
+}
+
+/* ألوان الأزرار */
+.btn-view {
+    background: #17a2b8;
+    color: white;
+}
+
+.btn-view:hover {
+    background: #117a8b;
+}
+
+.btn-edit {
+    background: #ffc107;
+    color: black;
+}
+
+.btn-edit:hover {
+    background: #e0a800;
+}
+
+.btn-delete {
+    background: #dc3545;
+    color: white;
+}
+
+.btn-delete:hover {
+    background: #b02a37;
+}
+
+.inline-form {
+    display: inline;
+    margin-left: 5px;
+}
+.inline-form button {
+    pointer-events: auto !important;
+}
+
